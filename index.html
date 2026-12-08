@@ -6,7 +6,7 @@
   <title>FIT BY SAAM — Coaching Sportif | Online & À Domicile</title>
   <meta name="description" content="Coaching sportif personnalisé en ligne et à domicile avec Coach Saam. Consultation gratuite et 1ère séance offerte." />
 
-  <!-- Fonts: Barlow Condensed (Athletic Editorial), Plus Jakarta Sans (Clean Body), Space Mono (Indices) -->
+  <!-- Fonts: Barlow Condensed, Plus Jakarta Sans, Space Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -45,7 +45,6 @@
       overflow-x: hidden;
     }
 
-    /* Subtle editorial film grain */
     .grain::before {
       content: "";
       position: fixed;
@@ -59,7 +58,6 @@
     .line { border-color: rgba(255, 255, 255, 0.09); }
     .line-strong { border-color: rgba(255, 255, 255, 0.16); }
 
-    /* Clean scroll reveal */
     .reveal {
       opacity: 0;
       transform: translateY(20px);
@@ -70,7 +68,6 @@
       transform: translateY(0);
     }
 
-    /* Subtle image zoom on hover */
     .img-frame img {
       transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -84,7 +81,6 @@
   <!-- Navigation -->
   <nav class="fixed top-0 inset-x-0 z-50 bg-bg/85 backdrop-blur-md border-b line">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-      <!-- Brand -->
       <a href="#" class="flex items-center gap-2.5 group">
         <span class="w-2 h-2 bg-accent inline-block transition-transform duration-300 group-hover:scale-125"></span>
         <span class="font-display font-extrabold text-2xl tracking-wider uppercase text-white">
@@ -92,7 +88,6 @@
         </span>
       </a>
 
-      <!-- Desktop Links -->
       <div class="hidden md:flex items-center gap-9 text-[13px] font-medium text-muted tracking-wide">
         <a href="#methode" class="hover:text-white transition-colors">Méthode</a>
         <a href="#philosophie" class="hover:text-white transition-colors">Philosophie</a>
@@ -100,7 +95,6 @@
         <a href="#contact" class="hover:text-white transition-colors">Contact</a>
       </div>
 
-      <!-- Desktop CTA -->
       <div class="hidden md:flex items-center gap-3">
         <a href="https://instagram.com/fit_by_saam" target="_blank" rel="noopener" aria-label="Instagram"
            class="w-9 h-9 border line hover:border-white/40 flex items-center justify-center text-muted hover:text-white transition-colors">
@@ -117,7 +111,6 @@
         </a>
       </div>
 
-      <!-- Mobile Menu Button -->
       <button id="menuBtn" aria-label="Menu" class="md:hidden w-10 h-10 border line flex flex-col items-center justify-center gap-1.5">
         <span class="w-5 h-px bg-white"></span>
         <span class="w-5 h-px bg-white"></span>
@@ -144,22 +137,20 @@
     </div>
   </nav>
 
-  <!-- Hero Section (Asymmetric Agency Split like Reference) -->
+  <!-- Hero Section -->
   <header class="pt-16 border-b line">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 lg:py-16">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
-        <!-- Left: Moody Framed Coach Portrait -->
+        <!-- Left: Coach Portrait -->
         <div class="lg:col-span-6 order-2 lg:order-1">
           <div class="img-frame relative bg-surface border line overflow-hidden aspect-[4/5] max-h-[620px] w-full">
             <img
-              src="hero.jpg"
+              src="IMG_0959.jpeg"
               alt="Coach Saam — Fit By Saam"
               class="w-full h-full object-cover object-top"
             />
-            <!-- Subtle Editorial Vignette -->
             <div class="absolute inset-0 bg-gradient-to-t from-bg/85 via-transparent to-bg/20"></div>
-            <!-- Minimal Corner Tag -->
             <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between border-t border-white/15 pt-4">
               <div>
                 <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent">Head Coach</p>
@@ -170,7 +161,7 @@
           </div>
         </div>
 
-        <!-- Right: Bold Typography & Direct Action -->
+        <!-- Right: Typography & Direct Action -->
         <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col justify-center">
           <div class="flex items-center gap-3 mb-6">
             <span class="w-8 h-px bg-accent"></span>
@@ -189,7 +180,6 @@
             Perte de poids, prise de muscle ou remise en forme. Un accompagnement structuré, adapté à ton rythme réel — avec <strong class="text-white font-medium">consultation gratuite</strong> et <strong class="text-white font-medium">1ère séance offerte</strong> pour démarrer sans risque.
           </p>
 
-          <!-- Direct Actions: WhatsApp + Instagram -->
           <div class="mt-9 flex flex-wrap items-center gap-3.5">
             <a href="https://wa.me/212663056581?text=Salam%20Coach%20Saam%2C%20je%20veux%20commencer%20avec%20la%20consultation%20gratuite%20et%20la%201%C3%A8re%20s%C3%A9ance%20offerte."
                target="_blank" rel="noopener"
@@ -207,7 +197,6 @@
             </a>
           </div>
 
-          <!-- Clean Mini Specs Row -->
           <div class="mt-12 pt-7 border-t line grid grid-cols-3 gap-4">
             <div>
               <p class="font-display font-bold text-2xl sm:text-3xl text-white">0 DH</p>
@@ -228,10 +217,9 @@
     </div>
   </header>
 
-  <!-- Section 01: Services / Ce Que Tu Reçois (Numbered Editorial Grid) -->
+  <!-- Section 01: Services -->
   <section id="methode" class="py-20 lg:py-28 border-b line">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <!-- Header Row -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
         <div>
           <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent mb-3">01 — L'Accompagnement</p>
@@ -244,9 +232,7 @@
         </p>
       </div>
 
-      <!-- Numbered Cards -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l line reveal">
-        <!-- 01 -->
         <div class="p-8 border-r border-b line bg-bg hover:bg-surface transition-colors flex flex-col justify-between min-h-[260px]">
           <div class="flex items-center justify-between">
             <span class="font-mono text-xs text-accent">01.</span>
@@ -262,7 +248,6 @@
           </div>
         </div>
 
-        <!-- 02 -->
         <div class="p-8 border-r border-b line bg-bg hover:bg-surface transition-colors flex flex-col justify-between min-h-[260px]">
           <div class="flex items-center justify-between">
             <span class="font-mono text-xs text-accent">02.</span>
@@ -278,7 +263,6 @@
           </div>
         </div>
 
-        <!-- 03 -->
         <div class="p-8 border-r border-b line bg-bg hover:bg-surface transition-colors flex flex-col justify-between min-h-[260px]">
           <div class="flex items-center justify-between">
             <span class="font-mono text-xs text-accent">03.</span>
@@ -294,7 +278,6 @@
           </div>
         </div>
 
-        <!-- 04 -->
         <div class="p-8 border-r border-b line bg-bg hover:bg-surface transition-colors flex flex-col justify-between min-h-[260px]">
           <div class="flex items-center justify-between">
             <span class="font-mono text-xs text-accent">04.</span>
@@ -313,7 +296,7 @@
     </div>
   </section>
 
-  <!-- Section 02: Oversized Editorial Quote (Signature Element from Reference) -->
+  <!-- Section 02: Editorial Quote -->
   <section id="philosophie" class="py-24 lg:py-32 border-b line bg-surface/40">
     <div class="max-w-5xl mx-auto px-5 sm:px-8 reveal">
       <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent mb-8">02 — Mindset</p>
@@ -333,12 +316,11 @@
     </div>
   </section>
 
-  <!-- Section 03: Split Story & Visual ("Same Guy, Bigger Goals") -->
+  <!-- Section 03: Story & Visual -->
   <section id="parcours" class="py-20 lg:py-28 border-b line">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
-        <!-- Left Copy -->
         <div class="lg:col-span-5 reveal">
           <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent mb-4">03 — L'Exigence</p>
           <h2 class="font-display font-extrabold text-5xl sm:text-6xl uppercase leading-[0.92] text-white mb-6">
@@ -349,7 +331,6 @@
             Que tu débutes complètement ou que tu veuilles passer au niveau supérieur, le plus dur n’est pas la salle — c’est d’avoir un cadre solide et quelqu’un qui te pousse quand tu veux lâcher.
           </p>
 
-          <!-- Clean Bullet List -->
           <ul class="space-y-3.5 border-t line pt-6 mb-9 text-sm text-neutral-300">
             <li class="flex items-center gap-3">
               <span class="w-1.5 h-1.5 bg-accent shrink-0"></span>
@@ -373,11 +354,10 @@
           </a>
         </div>
 
-        <!-- Right Editorial Visual -->
         <div class="lg:col-span-7 reveal">
           <div class="img-frame border line bg-surface overflow-hidden">
             <img
-              src="goals.jpg"
+              src="IMG_0960.jpeg"
               alt="Same Guy Bigger Goals — Fit By Saam"
               class="w-full h-auto max-h-[640px] object-cover object-center"
             />
@@ -388,7 +368,7 @@
     </div>
   </section>
 
-  <!-- Section 04: Full-Bleed Yellow CTA Banner (Inspired by Reference Finale) -->
+  <!-- Section 04: Yellow CTA Banner -->
   <section id="contact" class="bg-accent text-bg py-20 lg:py-24">
     <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center reveal">
       <p class="font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-bg/70 mb-4">
@@ -401,12 +381,10 @@
         Pas de formulaire compliqué. Envoie simplement un message sur WhatsApp ou Instagram avec ton objectif et on fixe ton bilan gratuit.
       </p>
 
-      <!-- Direct WhatsApp & Instagram Buttons -->
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="https://wa.me/212663056581?text=Salam%20Coach%20Saam%2C%20je%20souhaite%20r%C3%A9server%20ma%20consultation%20gratuite%20et%20ma%201%C3%A8re%20s%C3%A9ance%20offerte."
            target="_blank" rel="noopener"
            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-bg hover:bg-neutral-900 text-white text-xs sm:text-sm font-bold uppercase tracking-widest px-8 py-4 transition-colors">
-          <!-- WhatsApp SVG -->
           <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
           </svg>
@@ -416,7 +394,6 @@
         <a href="https://instagram.com/fit_by_saam"
            target="_blank" rel="noopener"
            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 border-2 border-bg hover:bg-bg hover:text-white text-bg text-xs sm:text-sm font-bold uppercase tracking-widest px-8 py-4 transition-colors">
-          <!-- Instagram SVG -->
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -428,11 +405,10 @@
     </div>
   </section>
 
-  <!-- Minimalist Agency Footer -->
+  <!-- Footer -->
   <footer class="bg-bg border-t line pt-16 pb-10">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b line">
-        <!-- Brand Column -->
         <div class="md:col-span-6">
           <a href="#" class="font-display font-extrabold text-3xl tracking-wider uppercase text-white">
             FIT BY <span class="text-accent">SAAM</span>
@@ -442,7 +418,6 @@
           </p>
         </div>
 
-        <!-- Navigation -->
         <div class="md:col-span-3">
           <p class="font-mono text-[11px] uppercase tracking-widest text-white mb-4">Navigation</p>
           <ul class="space-y-2.5 text-sm text-muted">
@@ -452,7 +427,6 @@
           </ul>
         </div>
 
-        <!-- Direct Contact -->
         <div class="md:col-span-3">
           <p class="font-mono text-[11px] uppercase tracking-widest text-white mb-4">Contact Direct</p>
           <ul class="space-y-2.5 text-sm text-muted">
@@ -471,7 +445,6 @@
         </div>
       </div>
 
-      <!-- Bottom Bar -->
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-neutral-500">
         <p>© 2026 FIT BY SAAM — TOUS DROITS RÉSERVÉS.</p>
         <p>DESIGNED WITH PRECISION</p>
@@ -479,9 +452,7 @@
     </div>
   </footer>
 
-  <!-- Minimal JS: Mobile Menu + Scroll Reveal -->
   <script>
-    // Mobile menu toggle
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     menuBtn.addEventListener('click', () => {
@@ -491,7 +462,6 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    // Subtle scroll reveal
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
